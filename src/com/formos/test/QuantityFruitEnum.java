@@ -1,14 +1,16 @@
 package com.formos.test;
 
+import java.math.BigDecimal;
+
 /**
  * @author saira
  */
 public enum QuantityFruitEnum {
-    STRAWBERRY("STRAWBERRY", 1.0), BANANA("BANANA",1.2), MANGO("MANGO", 1.4);
+    STRAWBERRY("STRAWBERRY", new BigDecimal("1.00")), BANANA("BANANA",new BigDecimal("1.20")), MANGO("MANGO", new BigDecimal("1.40"));
     private String name;
-    private Double quantity;//quantity per 1 milliliter of blended
+    private BigDecimal quantity;//quantity per 1 milliliter of blended
 
-    QuantityFruitEnum(String name, Double quantity) {
+    QuantityFruitEnum(String name, BigDecimal quantity) {
         this.name = name;
         this.quantity = quantity;
     }
@@ -21,11 +23,11 @@ public enum QuantityFruitEnum {
         this.name = name;
     }
 
-    public Double getQuantity() {
+    public BigDecimal getQuantity() {
         return quantity;
     }
 
-    public void setQuantity(Double quantity) {
+    public void setQuantity(BigDecimal quantity) {
         this.quantity = quantity;
     }
 }

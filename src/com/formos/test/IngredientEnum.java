@@ -10,7 +10,7 @@ public enum IngredientEnum {
     ,BANANA("BANANA")
     ,MANGO("MANGO")
     ,ICE("ICE")
-    ,MILK("CONDENSED MILK")
+    ,MILK("MILK")
     ,SUGAR("SUGAR")
     ,FRUIT("FRUIT");
     private String name;

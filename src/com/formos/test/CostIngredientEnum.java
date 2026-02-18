@@ -6,13 +6,13 @@ import java.math.BigDecimal;
  * @author saira
  */
 public enum CostIngredientEnum {
-    STRAWBERRY("STRAWBERRY", MeasurementUnitEnum.GRAM.getName(),new BigDecimal(1.0))
-    , BANANA("BANANA", MeasurementUnitEnum.GRAM.getName(),new BigDecimal(1.2))
-    , MANGO("MANGO", MeasurementUnitEnum.GRAM.getName(), new BigDecimal(1.4))
-    , ICE("ICE", MeasurementUnitEnum.MILLILITER.getName(), new BigDecimal(0.3))
-    , MILK("MILK", MeasurementUnitEnum.MILLILITER.getName(), new BigDecimal(0.2))
-    , SUGAR("SUGAR", MeasurementUnitEnum.GRAM.getName(), new BigDecimal(0.08))
-    , FRUIT("FRUIT", MeasurementUnitEnum.MILLILITER.getName(), new BigDecimal(0.25));
+    STRAWBERRY("STRAWBERRY", MeasurementUnitEnum.GRAM.getName(),new BigDecimal("1.00"))
+    , BANANA("BANANA", MeasurementUnitEnum.GRAM.getName(),new BigDecimal("1.20"))
+    , MANGO("MANGO", MeasurementUnitEnum.GRAM.getName(), new BigDecimal("1.40"))
+    , ICE("ICE", MeasurementUnitEnum.MILLILITER.getName(), new BigDecimal("0.30"))
+    , MILK("MILK", MeasurementUnitEnum.MILLILITER.getName(), new BigDecimal("0.20"))
+    , SUGAR("SUGAR", MeasurementUnitEnum.GRAM.getName(), new BigDecimal("0.08"))
+    , FRUIT("FRUIT", MeasurementUnitEnum.MILLILITER.getName(), new BigDecimal("0.25"));
 
     private String name;
     private String unit;

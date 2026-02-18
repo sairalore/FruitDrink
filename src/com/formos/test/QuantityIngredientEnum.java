@@ -6,13 +6,13 @@ import java.math.BigDecimal;
  * @author saira
  */
 public enum QuantityIngredientEnum {
-    FRUIT("FRUIT", 0.5)
-    ,ICE("ICE", 0.3),MILK("MILK",0.2), SUGAR("SUGAR",0.08);
+    FRUIT("FRUIT", new BigDecimal("0.50"))
+    ,ICE("ICE", new BigDecimal("0.30")),MILK("MILK", new BigDecimal("0.20")), SUGAR("SUGAR", new BigDecimal("0.08"));
 
     private String name;
-    private Double quantityPerMl;//quantity per 1 milliliter of juice
+    private BigDecimal quantityPerMl;//quantity per 1 milliliter of juice
 
-    QuantityIngredientEnum(String name, Double quantityPerMl) {
+    QuantityIngredientEnum(String name, BigDecimal quantityPerMl) {
         this.name = name;
         this.quantityPerMl = quantityPerMl;
     }
@@ -25,11 +25,11 @@ public enum QuantityIngredientEnum {
         this.name = name;
     }
 
-    public Double getQuantityPerMl() {
+    public BigDecimal getQuantityPerMl() {
         return quantityPerMl;
     }
 
-    public void setQuantityPerMl(Double quantityPerMl) {
+    public void setQuantityPerMl(BigDecimal quantityPerMl) {
         this.quantityPerMl = quantityPerMl;
     }
 }
